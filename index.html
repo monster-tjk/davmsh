@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Школа программирования YtYt</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <div class="navbar__logo">
+          <img src="./img/Group 1 (2).png" alt="YtYt Logo" />
+        </div>
+        <nav class="navbar__links">
+          <a href="#">Чему вы научитесь</a>
+          <a href="#">Процесс обучения</a>
+          <a href="#">Стоимость</a>
+          <a href="#">Контакты</a>
+        </nav>
+        <div class="navbar__auth">
+          <a href="#">Регистрация</a>
+          <button class="btn btn--blue">→ Войти</button>
+        </div>
+        <button class="burger" onclick="toggleMenu()">☰</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>
+            Школа <span class="orange">{</span>программирования<span
+              class="orange"
+              >}</span
+            >
+            для тех, кому нужны реальные навыки, а не просто сертификат
+          </h1>
+          <p>
+            Пройдите тестирование, чтобы получить доступ к бесплатным вводным
+            урокам
+          </p>
+          <button class="btn btn--orange">Пройти тестирование</button>
+        </div>
+        <img
+          src="./img/Layer 2 (1).png"
+          alt="Ноутбук с кодом"
+          class="hero__image"
+        />
+      </div>
+    </section>
+
+    <section class="section technologies">
+      <div class="container">
+        <h2 class="section__title">Какие технологии вы изучите:</h2>
+        <div class="tech-card">
+          <img src="./img/Group 1175.png" alt="Технологии" />
+          <div class="tech-tags">
+            <span class="tag tag--blue">Язык программирования Python</span>
+            <span class="tag tag--orange">Сети</span>
+            <span class="tag tag--coral">Базы данных</span>
+            <span class="tag tag--green">Фреймворки Flask и Django</span>
+            <span class="tag tag--cyan">Отладка и тестирование</span>
+            <span class="tag tag--navy">Docker</span>
+            <span class="tag tag--purple">Git</span>
+            <p class="tech-note">
+              Это необходимый минимум для современного backend-разработчика
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits">
+      <div class="container">
+        <h2 class="section__title">
+          Обучение в YtYt – это удобно и результативно
+        </h2>
+        <div class="cards-grid">
+          <div class="card">
+            <img src="./img/svg-gobbler 1.png" alt="" />
+            <h4>Огромное количество практики</h4>
+            <p>
+              Более 500 самостоятельных заданий и 20 полноценных больших
+              проектов
+            </p>
+          </div>
+          <div class="card">
+            <img src="./img/svg-gobbler 1.png" alt="" />
+            <h4>Огромное количество практики</h4>
+            <p>
+              Более 500 самостоятельных заданий и 20 полноценных больших
+              проектов
+            </p>
+          </div>
+          <div class="card">
+            <img src="./img/svg-gobbler 1.png" alt="" />
+            <h4>Огромное количество практики</h4>
+            <p>
+              Более 500 самостоятельных заданий и 20 полноценных больших
+              проектов
+            </p>
+          </div>
+          <div class="card">
+            <img src="./img/svg-gobbler 1.png" alt="" />
+            <h4>Огромное количество практики</h4>
+            <p>
+              Более 500 самостоятельных заданий и 20 полноценных больших
+              проектов
+            </p>
+          </div>
+          <div class="card">
+            <img src="./img/svg-gobbler 1.png" alt="" />
+            <h4>Огромное количество практики</h4>
+            <p>
+              Более 500 самостоятельных заданий и 20 полноценных больших
+              проектов
+            </p>
+          </div>
+          <div class="card">
+            <img src="./img/svg-gobbler 1.png" alt="" />
+            <h4>Огромное количество практики</h4>
+            <p>
+              Более 500 самостоятельных заданий и 20 полноценных больших
+              проектов
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" style="background: #eaf2f5">
+      <div class="container">
+        <h2 class="section__title">Как происходит обучение на YtYt?</h2>
+        <img
+          src="./img/Group 1178.png"
+          alt="Процесс обучения"
+          class="process__image"
+        />
+
+        <div class="steps">
+          <div class="step">
+            <span class="step__number">01</span>
+            <h4>Вы изучаете урок на удобной платформе</h4>
+            <p>Смотрите видео, читайте теорию в удобном темпе</p>
+          </div>
+          <div class="step">
+            <span class="step__number">02</span>
+            <h4>Выполняете практические задания</h4>
+            <p>Закрепляете знания через реальные задачи</p>
+          </div>
+          <div class="step">
+            <span class="step__number">03</span>
+            <h4>Получаете обратную связь от программистов</h4>
+            <p>Опытные наставники проверяют ваш код</p>
+          </div>
+        </div>
+
+        <div class="proof">
+          <div class="proof__item">
+            <img src="Layer 2.png" alt="" />
+            <h4>Просто и подробно</h4>
+            <p>Материал объясняется простым языком с примерами из жизни</p>
+          </div>
+          <div class="proof__item">
+            <img src="Layer 2.png" alt="" />
+            <h4>Методика обучения</h4>
+            <p>Современные подходы, которые реально работают</p>
+          </div>
+        </div>
+
+        <div class="process__cta">
+          <p>Попробуйте бесплатно — пройдите вводный урок прямо сейчас</p>
+          <button class="btn btn--orange">Попробовать бесплатно</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing">
+      <div class="container">
+        <h2 class="section__title">Стоимость обучения</h2>
+
+        <div class="pricing__toggle">
+          <span class="tag tag--blue">Вся программа</span>
+          <span class="tag tag--orange">Любой блок</span>
+          <span class="tag tag--green">Если вы студент</span>
+        </div>
+
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th>Модуль</th>
+              <th>Уроков</th>
+              <th>Цена</th>
+              <th>Со скидкой</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row--gray">
+              <td>Язык программирования Python</td>
+              <td>36</td>
+              <td>10 400 ₽</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Сети</td>
+              <td>8</td>
+              <td>2 300 ₽</td>
+              <td>—</td>
+            </tr>
+            <tr class="row--gray">
+              <td>Базы данных</td>
+              <td>10</td>
+              <td>2 900 ₽</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Фреймворки Flask и Django</td>
+              <td>24</td>
+              <td>6 900 ₽</td>
+              <td>—</td>
+            </tr>
+            <tr class="row--gray">
+              <td>Отладка и тестирование</td>
+              <td>8</td>
+              <td>2 300 ₽</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Docker</td>
+              <td>6</td>
+              <td>1 700 ₽</td>
+              <td>—</td>
+            </tr>
+            <tr class="row--gray">
+              <td>Git</td>
+              <td>6</td>
+              <td>1 700 ₽</td>
+              <td>—</td>
+            </tr>
+            <tr class="row--total">
+              <td><strong>Итого</strong></td>
+              <td>98</td>
+              <td>28 200 ₽</td>
+              <td>74 900 ₽</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="pricing__note">
+          При покупке всей программы сразу действует скидка
+        </p>
+
+        <div class="pricing__cta">
+          <p>
+            Начните обучение сегодня и получите доступ к первому модулю
+            бесплатно
+          </p>
+          <button class="btn btn--orange">Начать обучение</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <img src="Group 1.png" alt="YtYt" />
+          <div class="footer__socials">
+            <a href="#">VK</a>
+            <a href="#">TG</a>
+            <a href="#">YT</a>
+            <a href="#">IN</a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h5>Обучение</h5>
+          <a href="#">Чему вы научитесь</a>
+          <a href="#">Процесс обучения</a>
+          <a href="#">Стоимость</a>
+        </div>
+        <div class="footer__links">
+          <h5>Компания</h5>
+          <a href="#">О нас</a>
+          <a href="#">Контакты</a>
+          <a href="#">Блог</a>
+        </div>
+        <div class="footer__contact">
+          <h5>Контакты</h5>
+          <p>info@ytyt.ru</p>
+          <button class="btn btn--orange">Связаться с нами</button>
+        </div>
+      </div>
+      <div class="footer__bottom container">
+        <p>© 2024 YtYt. Все права защищены.</p>
+        <div>
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Оферта</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

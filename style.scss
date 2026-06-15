@@ -1,0 +1,464 @@
+$orange:    #F15525;  
+$blue:      #38BFF2; 
+$bg-light:  #EAF2F5;   
+$dark:      #131313;   
+$gray:       #888888;   
+$max-width: 1200px;
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin btn {
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 12px 24px;
+    font-size: 15px;
+    transition: background 0.2s, color 0.2s;
+}
+* {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 80px 0;
+}
+.section__title {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.btn {
+    @include btn;
+}
+.btn:hover {
+    background: $dark;
+}
+.btn:active {
+    background: whitesmoke;
+    color: $dark;
+}
+.btn--orange { 
+    background: $orange; 
+}
+.btn--blue { 
+    background: $blue; 
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    color: white;
+    font-size: 13px;
+}
+.tag--blue   { background: #5096FF; }
+.tag--orange { background: #FFB359; }
+.tag--coral  { background: #FF6F50; }
+.tag--green  { background: #4BD071; }
+.tag--cyan   { background: #50C0FF; }
+.tag--navy   { background: #4B77B9; }
+.tag--purple { background: #AF93FF; }
+
+.orange { color: $orange; }
+
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    z-index: 100;
+}
+.navbar__inner {
+    @include flex-between;
+    height: 65px;
+}
+.navbar__logo img { 
+    height: 35px; 
+}
+.navbar__links {
+    display: flex;
+    gap: 30px;
+}
+.navbar__links a {
+    text-decoration: none;
+    color: $dark;
+    font-size: 14px;
+}
+.navbar__links a:hover { 
+    color: $orange; 
+}
+.navbar__auth {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.navbar__auth a {
+    text-decoration: none;
+    color: $dark;
+    font-size: 14px;
+}
+.navbar .burger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: $orange;
+}
+
+.hero {
+    padding: 60px 0;
+}
+.hero__inner {
+    @include flex-between;
+    gap: 40px;
+}
+.hero__text {
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.hero__text h1 {
+    font-size: 34px;
+    line-height: 1.3;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+.hero__text p { 
+    color: $gray; 
+    font-size: 15px; 
+}
+.hero__image {
+    max-width: 480px;
+    width: 100%;
+}
+
+.technologies .tech-card {
+    display: flex;
+    align-items: flex-end;
+    gap: 40px;
+    background: $bg-light;
+    border-radius: 40px;
+    padding: 30px 40px;
+}
+.technologies .tech-card img { 
+    width: 350px; 
+}
+.technologies .tech-card .tech-tags {
+    display: flex;
+    flex-wrap: wrap;   
+    gap: 10px;
+}
+.technologies .tech-card .tech-tags .tech-note {
+    width: 100%;
+    margin-top: 10px;
+    color: $gray;
+    font-size: 14px;
+}
+
+
+.benefits .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 373px); 
+    gap: 20px;
+}
+.benefits .card {
+    background: $bg-light;
+    border-radius: 20px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+.benefits .card img {
+    width: 80px; 
+    height: 80px; 
+    object-fit: contain; 
+}
+.benefits .card h4 { 
+    font-size: 15px;
+}
+.benefits .card p { 
+    font-size: 13px; 
+    color: $gray; 
+}
+.benefits .card--wide {   
+    grid-column: 1 / -1; 
+    flex-direction: row; 
+    text-align: left; 
+}
+
+
+.process .process__image {
+    display: block;
+    width: 700px;
+    margin: 0 auto 50px;
+    border-radius: 20px;
+}
+.process .steps {
+    display: grid;
+    grid-template-columns: repeat(3, 366px); 
+    gap: 30px;
+    margin-bottom: 50px;
+}
+.process .step {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.process .step__number {
+    font-size: 40px;
+    font-weight: bold;
+    color: $orange;
+}
+.process .step h4 { 
+    font-size: 16px; 
+}
+.process .step p { 
+    font-size: 14px; 
+    color: $gray; 
+}
+.process .proof {
+    display: grid;
+    grid-template-columns: repeat(2, 565px); 
+    gap: 30px;
+    margin-bottom: 50px;
+}
+.process .proof__item {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.process .proof__item img { 
+    width: 100%;
+    border-radius: 10px; 
+}
+.process .proof__item h4 { 
+    font-size: 18px; 
+}
+.process .proof__item p { 
+    font-size: 14px; 
+    color: $gray; 
+}
+.process .process__cta {
+    @include flex-center;
+    gap: 30px;
+    background: white;
+    border-radius: 30px;
+    padding: 20px 40px;
+}
+.process .process__cta p { 
+    color: $gray; 
+    font-size: 14px; 
+    max-width: 400px; 
+}
+
+
+.pricing__toggle {
+    @include flex-center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+.pricing .pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.pricing .pricing-table th, 
+.pricing .pricing-table td {
+    padding: 14px 20px;
+    text-align: left;
+    font-size: 14px;
+}
+.pricing .pricing-table th { 
+    font-weight: bold; 
+    background: white; 
+}
+.pricing .pricing-table .row--gray { 
+    background: #F3F3F3; 
+}
+.pricing .pricing-table .row--total {
+    background: $bg-light;
+    font-weight: bold;
+}
+.pricing__note {
+    font-size: 12px;
+    color: $gray;
+    margin-bottom: 40px;
+}
+.pricing__cta {
+    @include flex-center;
+    gap: 30px;
+    background: $bg-light;
+    border-radius: 20px;
+    padding: 30px;
+}
+.pricing__cta p { 
+    font-size: 15px; 
+    max-width: 500px; 
+}
+
+
+.footer {
+    background: white;
+    border-top: 2px solid #eee;
+    padding: 60px 0 20px;
+}
+.footer__inner {
+    display: grid;
+    grid-template-columns: 460px 220px 220px 220px; 
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #eee;
+}
+.footer__brand {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer__brand img { 
+    height: 35px; 
+}
+.footer__socials {
+    display: flex;
+    gap: 15px;
+}
+.footer__socials a {
+    text-decoration: none;
+    color: $orange;
+    font-weight: bold;
+}
+.footer__links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.footer__links h5 { 
+    font-size: 15px; 
+    margin-bottom: 5px; 
+}
+.footer__links a {
+    text-decoration: none;
+    color: $gray;
+    font-size: 14px;
+}
+.footer__links a:hover { 
+    color: $orange; 
+}
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footer__contact h5 { 
+    font-size: 15px; 
+}
+.footer__contact p { 
+    color: $gray; 
+    font-size: 14px; 
+}
+.footer__bottom {
+    @include flex-between;
+    padding-top: 20px;
+    color: $gray;
+    font-size: 13px;
+}
+.footer__bottom a {
+    text-decoration: none;
+    color: $gray;
+    margin-left: 20px;
+}
+.footer__bottom a:hover { 
+    color: $orange; 
+}
+
+
+@media (max-width: 510px) {
+    body { 
+        max-width: 100%; 
+        overflow-x: hidden; 
+    }
+    .navbar__links {
+        display: none;    
+        flex-direction: column;
+        position: absolute;
+        top: 65px; left: 0; right: 0;
+        background: white;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+    .navbar__links.open { 
+        display: flex; 
+    } 
+    .navbar__auth a { 
+        display: none; 
+    }
+    .navbar .burger { 
+        display: block; 
+    }
+
+    .hero__inner {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero__image { 
+        max-width: 100%; 
+    }
+    .technologies .tech-card {
+        flex-direction: column;
+    }
+    .technologies .tech-card img { 
+        width: 100%; 
+    }
+
+    .benefits .cards-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .benefits .card--wide { 
+        flex-direction: column; 
+    }
+    .process .steps { 
+        grid-template-columns: 1fr !important; 
+    }
+    .process .proof { 
+        grid-template-columns: 1fr !important; 
+    }
+    .footer__inner {
+        grid-template-columns: 1fr !important;
+    }
+    .footer__bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
